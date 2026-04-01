@@ -20,7 +20,7 @@ export default function MessageInput({ onSend, disabled }: { onSend: (text: stri
         onChange={(e) => setText(e.target.value)}
         placeholder="Type a message..."
         disabled={disabled}
-        className="flex-1 px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 text-sm disabled:opacity-50"
+        className="flex-1 px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 text-sm text-gray-900 placeholder-gray-400 disabled:opacity-50"
       />
       <button
         type="submit"
